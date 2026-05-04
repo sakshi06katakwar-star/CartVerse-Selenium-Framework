@@ -8,6 +8,7 @@ package com.cartverse.tests;
 import com.cartverse.base.BaseTest;
 import com.cartverse.pages.FormPage;
 import org.openqa.selenium.WebDriver;
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class FormTest extends BaseTest {
@@ -21,18 +22,22 @@ public class FormTest extends BaseTest {
         formPage.enterPhone("9875648329");
         formPage.selectGender();
         formPage.selectDay();
+
+        // ✅ Assertion added HERE
+      //  Assert.assertEquals(formPage.enterName(), "Sakshi");
+    }
         
     }
-}
+
 //🧠 Why Inside tests Package?
 //
 //👉 Framework separation:
 //
-//Layer	Purpose
-//pages	Page logic (locators + actions)
-//tests	Test scenarios
-//base	Setup/teardown
-//utils	Helpers
+//Layer	         Purpose
+//pages	     Page logic (locators + actions)
+//tests	     Test scenarios
+//base	     Setup/teardown
+//utils	     Helpers
 //🎯 Interview Answer
 //
 //I keep test classes in a separate tests package to maintain separation between test logic and
